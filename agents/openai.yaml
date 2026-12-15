@@ -1,0 +1,4 @@
+interface:
+  display_name: "全彩手办制作与发布 · 手办与键帽"
+  short_description: "把创意做成全彩小手办和 MX 键帽，检查网格与贴图，导出工程和打印包"
+  default_prompt: "请用 $full-color-figurine 把我的创意做成全彩手办或键帽，生成模型并检查实物尺寸、颜色和打印风险。"

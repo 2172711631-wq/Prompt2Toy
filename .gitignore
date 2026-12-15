@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.ruff_cache/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+*.blend*
+*.glb
+*.zip
+*.obj
+*.mtl
+*.log
+OUT/
+dist/
